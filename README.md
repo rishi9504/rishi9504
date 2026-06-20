@@ -24,8 +24,8 @@
 
 I'm **Hrishikesh Kumar**. I work as a software engineer during the day. At night, I switch into my creator mode — spreading knowledge about software development and engineering!
 
-- 🔭 I'm currently working with **Gartner**
-- 🌱 I'm currently learning **React**
+- 🔭 I'm currently working with **Okta**
+- 🌱 I'm currently learning **RAG for Distributed Systems**
 - 💼 I'm open to **freelancing projects**
 - 🤟🏻 I'm a history geek, amateur poet, and history lover — I also write poetry, blogs, and play cricket!
 - 😝 **Fun fact:** I suffer from Claustrophobia
